@@ -1,0 +1,28 @@
+✅ Python Version
+
+Python 3.6+ (AST module features work properly, f-strings supported)
+
+✅ Required Modules
+Module	Installation / Note
+tkinter	Comes pre-installed with Python on Windows, Mac, Linux. No pip install needed.
+math	Built-in Python module.
+ast	Built-in Python module.
+operator	Built-in Python module.
+✅ Optional (for modern UI upgrades)
+
+customtkinter → if you later convert to CustomTkinter for dark/light mode or better styling:
+
+pip install customtkinter
+
+✅ Example requirements.txt
+# Standard modules (no installation needed)
+tkinter
+math
+ast
+operator
+
+# Optional for modern UI
+customtkinter
+
+
+Note: Even if you leave requirements.txt empty, anyone with Python 3.6+ can run your project.
